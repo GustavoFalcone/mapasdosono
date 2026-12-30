@@ -13,47 +13,47 @@ export const offerConfig = {
 };
 export const audiences = [
   {
-    "image": "/assets/generated/sono-student.png",
+    "image": "/assets/generated/sono-student.webp",
     "title": "Estudantes de Psicologia",
     "text": "Para quem quer compreender e revisar assuntos como sono REM, memória e emoções com explicações ilustradas e fáceis de consultar."
   },
   {
-    "image": "/assets/generated/sono-psychologist.png",
+    "image": "/assets/generated/sono-psychologist.webp",
     "title": "Psicólogos e neuropsicólogos",
     "text": "Para quem busca um apoio visual para consultar conceitos sobre o sono e complementar suas explicações sobre descanso e saúde emocional."
   },
   {
-    "image": "/assets/generated/sono-health.png",
+    "image": "/assets/generated/sono-health.webp",
     "title": "Estudantes e profissionais da saúde",
     "text": "Para quem deseja estudar o funcionamento do sono, seus principais distúrbios e temas como respiração e polissonografia de forma prática e organizada."
   },
   {
-    "image": "/assets/generated/sono-fitness.png",
+    "image": "/assets/generated/sono-fitness.webp",
     "title": "Profissionais de Educação Física",
     "text": "Para quem quer entender melhor a relação do sono com recuperação muscular, desempenho e rotina de treinos, com mapas visuais para consultar sempre que precisar."
   }
 ];
 export const bonuses = [
   {
-    "image": "/assets/bonus/sono-bonus-01.png",
+    "image": "/assets/bonus/sono-bonus-01.webp",
     "title": "+50 Termos do Sono Explicados",
     "text": "Consulte os principais termos do material, como melatonina, adenosina e ritmo circadiano, com explicações claras para estudar com mais segurança.",
     "value": "R$ 19,90"
   },
   {
-    "image": "/assets/bonus/sono-bonus-02.png",
+    "image": "/assets/bonus/sono-bonus-02.webp",
     "title": "Atlas Visual da Anatomia do Sono — +20 Pranchas Ilustradas",
     "text": "Visualize as estruturas relacionadas ao sono em mais de 20 pranchas ilustradas e compreenda melhor as partes do corpo apresentadas nos mapas.",
     "value": "R$ 29,90"
   },
   {
-    "image": "/assets/bonus/sono-bonus-03.png",
+    "image": "/assets/bonus/sono-bonus-03.webp",
     "title": "+30 Situações do Dia a Dia Explicadas",
     "text": "Entenda como os conceitos estudados aparecem em situações reais, como o consumo de café, o uso de telas à noite e as mudanças de horário na rotina.",
     "value": "R$ 24,90"
   },
   {
-    "image": "/assets/bonus/sono-bonus-04.png",
+    "image": "/assets/bonus/sono-bonus-04.webp",
     "title": "Certificado de Conclusão",
     "text": "Receba um certificado digital para preencher e registrar a conclusão do seu estudo dos 100 Mapas Mentais de Saúde do Sono.",
     "value": "R$ 9,90"
