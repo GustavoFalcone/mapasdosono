@@ -1,45 +1,132 @@
 export const offerConfig = {
-  name: "Atlas Visual do Pizzaiolo",
+  name: "100 Mapas Mentais de Saúde do Sono",
   basicPrice: "R$ 10,00",
-  completePrice: "R$ 37,90",
+  completePrice: "R$ 27,90",
   completeAnchor: "DE R$ 97,00",
-  upgradePrice: "R$ 27,90",
-  bonusTotal: "R$ 87,00",
-  basicCheckout: "https://ggcheckout.app/checkout/v5/uj4fVpirOekIbwYhmGugkl",
-  completeCheckout: "https://ggcheckout.app/checkout/v5/hvM6EZ5zF4TrU7J418GGrI",
-  upgradeCheckout: "https://ggcheckout.app/checkout/v5/xXeFtgBwKld9HU7WKYyRc5",
+  upgradePrice: "R$ 17,90",
+  bonusTotal: "R$ 84,60",
+  basicCheckout: "https://ggcheckout.app/checkout/v5/JpvdwarhtekzCXfo8XOLqL",
+  completeCheckout: "https://ggcheckout.app/checkout/v5/NgLNGdShdh9OK9WLwXRQwj",
+  upgradeCheckout: "https://ggcheckout.app/checkout/v5/vEDZ7Py9jtZluAL2fSHve3",
   countdownMinutes: 80,
   countdownStorageKey: "atlas-pizzaiolo:offer-start:v2"
 };
 export const audiences = [
-  { image: "/assets/generated/pizzaiolo-iniciante.webp", title: "Pizzaiolo iniciante ou auxiliar", text: "Para quem está começando ou estudando sobre pizzas e ainda se confunde com ingredientes, sabores e montagens." },
-  { image: "/assets/generated/pizzaiolo-profissional.webp", title: "Quem já trabalha em Pizzarias", text: "Para quem precisa consultar rapidamente um sabor, conferir os componentes e não depender somente da memória no meio da produção." },
-  { image: "/assets/generated/dono-gerente.webp", title: "Dono ou gerente de pizzaria", text: "Para quem quer usar o material como apoio visual para organizar referências de montagem e facilitar o treinamento de quem está entrando na equipe." },
-  { image: "/assets/generated/empreendedor.webp", title: "Quem vende pizza em casa ou está começando um delivery (Empreendedores)", text: "Para empreendedores terem uma base visual de diferentes sabores para ampliar seu repertório sem precisar improvisar cada montagem do zero." }
+  {
+    "image": "/assets/generated/sono-student.png",
+    "title": "Estudantes de Psicologia",
+    "text": "Para quem quer compreender e revisar assuntos como sono REM, memória e emoções com explicações ilustradas e fáceis de consultar."
+  },
+  {
+    "image": "/assets/generated/sono-psychologist.png",
+    "title": "Psicólogos e neuropsicólogos",
+    "text": "Para quem busca um apoio visual para consultar conceitos sobre o sono e complementar suas explicações sobre descanso e saúde emocional."
+  },
+  {
+    "image": "/assets/generated/sono-health.png",
+    "title": "Estudantes e profissionais da saúde",
+    "text": "Para quem deseja estudar o funcionamento do sono, seus principais distúrbios e temas como respiração e polissonografia de forma prática e organizada."
+  },
+  {
+    "image": "/assets/generated/sono-fitness.png",
+    "title": "Profissionais de Educação Física",
+    "text": "Para quem quer entender melhor a relação do sono com recuperação muscular, desempenho e rotina de treinos, com mapas visuais para consultar sempre que precisar."
+  }
 ];
 export const bonuses = [
-  { image: "/assets/bonus/bonus-01.webp", title: "Manual Visual de Pré-Preparo dos Ingredientes", summaryTitle: "MANUAL VISUAL DE PRÉ-PREPARO DOS INGREDIENTES", shortTitle: "Manual Visual de Pré-Preparo", text: "Um material ilustrado para consultar cortes, organização e pré-preparo de ingredientes usados na montagem.", summary: "Veja como organizar e preparar diferentes ingredientes antes da montagem de forma muito mais visual.", value: "R$ 27,00", icon: "prep" },
-  { image: "/assets/bonus/bonus-02.webp", title: "Guia Visual de Porcionamento e Distribuição", summaryTitle: "GUIA VISUAL DE PORCIONAMENTO E DISTRIBUIÇÃO", shortTitle: "Guia Visual de Porcionamento e Distribuição", text: "Veja exemplos visuais de distribuição para evitar concentração excessiva e compreender melhor a área de cobertura da pizza.", summary: "Referências visuais para entender melhor como distribuir os ingredientes pela área útil da pizza.", value: "R$ 23,00", icon: "sectors" },
-  { image: "/assets/bonus/bonus-03.webp", title: "+30 Desafios Visuais do Pizzaiolo", summaryTitle: "+30 DESAFIOS VISUAIS DO PIZZAIOLO", shortTitle: "+30 Desafios Visuais do Pizzaiolo", text: "Desafios ilustrados para testar seu olhar, identificar problemas e praticar a leitura visual de diferentes montagens.", summary: "Exercícios ilustrados para testar seu olhar e treinar a identificação de problemas de montagem e distribuição.", value: "R$ 17,00", icon: "eye" },
-  { image: "/assets/bonus/bonus-04.webp", title: "Certificado de Conclusão", summaryTitle: "CERTIFICADO DE CONCLUSÃO", shortTitle: "Certificado de Conclusão", text: "Certificado digital para registrar a conclusão do material.", summary: "Um certificado digital de conclusão do material para registrar que você finalizou o conteúdo.", value: "R$ 20,00", icon: "certificate" }
+  {
+    "image": "/assets/bonus/sono-bonus-01.png",
+    "title": "+50 Termos do Sono Explicados",
+    "text": "Consulte os principais termos do material, como melatonina, adenosina e ritmo circadiano, com explicações claras para estudar com mais segurança.",
+    "value": "R$ 19,90"
+  },
+  {
+    "image": "/assets/bonus/sono-bonus-02.png",
+    "title": "Atlas Visual da Anatomia do Sono — +20 Pranchas Ilustradas",
+    "text": "Visualize as estruturas relacionadas ao sono em mais de 20 pranchas ilustradas e compreenda melhor as partes do corpo apresentadas nos mapas.",
+    "value": "R$ 29,90"
+  },
+  {
+    "image": "/assets/bonus/sono-bonus-03.png",
+    "title": "+30 Situações do Dia a Dia Explicadas",
+    "text": "Entenda como os conceitos estudados aparecem em situações reais, como o consumo de café, o uso de telas à noite e as mudanças de horário na rotina.",
+    "value": "R$ 24,90"
+  },
+  {
+    "image": "/assets/bonus/sono-bonus-04.png",
+    "title": "Certificado de Conclusão",
+    "text": "Receba um certificado digital para preencher e registrar a conclusão do seu estudo dos 100 Mapas Mentais de Saúde do Sono.",
+    "value": "R$ 9,90"
+  }
 ];
 export const summaryItems = [
-  { key: "fichas", title: "+100 Fichas de Montagem de Pizzas", text: "Dos sabores tradicionais às combinações com 2, 3 e 4 sabores em uma única pizza." },
-  { key: "camadas", title: "Ilustrações detalhadas de cada montagem", text: "Veja cada camada da pizza, os ingredientes utilizados e como distribuí-los sobre a massa." },
-  { key: "consulta", title: "Conteúdo organizado para consulta rápida", text: "Encontre o sabor que precisa sem perder tempo pesquisando ou tentando lembrar de cabeça." },
-  { key: "sequencia", title: "Explicações simples e diretas", text: "Entenda o que colocar primeiro, o que vem depois e como finalizar cada pizza." },
-  { key: "bancada", title: "Aplicação prática no dia a dia", text: "Consulte pelo celular ou imprima as fichas para ter sempre à mão na sua bancada." }
+  {
+    "key": "maps",
+    "title": "100 Mapas Mentais de Saúde do Sono",
+    "text": "Um material digital com 100 páginas ilustradas, organizadas em 10 módulos. Você encontra desde as fases e os ciclos do sono até distúrbios, hábitos, saúde cerebral e avaliação do sono."
+  },
+  {
+    "key": "clarity",
+    "title": "Entenda conteúdos complexos com mais clareza",
+    "text": "Visualize o papel da melatonina, da adenosina e do relógio biológico por meio de ilustrações, setas e explicações objetivas que conectam cada assunto ao funcionamento do sono."
+  },
+  {
+    "key": "review",
+    "title": "Tenha mais praticidade para estudar e revisar",
+    "text": "Consulte mapas sobre sono REM, insônia, apneia, memória e outros temas sempre que quiser relembrar um conceito ou complementar seus estudos."
+  },
+  {
+    "key": "explain",
+    "title": "Conte com apoio visual para suas explicações",
+    "text": "Utilize as páginas para organizar o que você aprendeu e apoiar suas explicações sobre descanso, hábitos e saúde do sono no seu contexto de estudo ou atuação profissional."
+  },
+  {
+    "key": "devices",
+    "title": "Acesse o material no seu dia a dia",
+    "text": "Abra o PDF pelo celular, tablet ou computador para estudar em casa, revisar antes de uma aula ou consultar um assunto quando precisar."
+  }
 ];
 export const faqs = [
-  ["O que é o Atlas Visual do Pizzaiolo?", "É um material digital com +100 Mapas de Montagem de Pizzas. Cada mapa apresenta a pizza visualmente para facilitar a consulta dos componentes, da anatomia e da estrutura de montagem."],
-  ["Serve para quem está começando?", "Sim. O material foi pensado justamente para ser fácil de consultar, inclusive por pizzaiolos iniciantes, auxiliares e pessoas que ainda estão ganhando experiência na bancada."],
-  ["Já trabalho como pizzaiolo. Ainda pode me ajudar?", "Sim. Você pode usar o Atlas como referência rápida quando quiser conferir um sabor, uma composição ou uma pizza dividida sem depender apenas da memória."],
-  ["É um curso em vídeo?", "Não. O Atlas é um material visual e digital de consulta. A proposta é abrir, localizar a pizza e entender a montagem sem precisar assistir a aulas longas."],
-  ["Como vou receber o material?", "O material é digital. Após a confirmação da compra, o acesso é liberado conforme o processo da plataforma utilizada no checkout."],
-  ["Posso usar pelo celular?", "Sim. O material foi pensado para consulta digital e pode ser aberto pelo celular. Você também poderá imprimir páginas quando isso for mais prático para sua rotina."],
-  ["Preciso seguir todas as montagens exatamente iguais?", "Não. O Atlas funciona como referência visual. Cada pizzaria pode possuir seu próprio padrão de massa, porcionamento, ingredientes e montagem, então o conteúdo pode ser adaptado à realidade da operação."],
-  ["O certificado me torna um pizzaiolo profissional?", "Não. O certificado registra a conclusão do material e não substitui formação profissional, certificação reconhecida ou exigências específicas da profissão."],
-  ["Qual a diferença entre o Plano Básico e o Completo?", "O Plano Básico libera o Atlas principal com os +100 Mapas de Montagem. O Plano Completo inclui o Atlas e também os quatro bônus da oferta."]
+  [
+    "O que eu vou receber?",
+    "Você receberá um material digital com 100 mapas mentais ilustrados sobre a saúde do sono, organizados por temas como ciclos do sono, relógio biológico, hábitos, distúrbios e efeitos do sono no corpo. Os bônus acompanham a opção de compra em que estiverem indicados."
+  ],
+  [
+    "Os mapas têm explicações ou são apenas imagens?",
+    "Têm explicações. Cada página combina ilustrações, destaques e textos objetivos para mostrar o que é cada conceito, como ele se relaciona com o sono e quais pontos merecem atenção."
+  ],
+  [
+    "Preciso ser profissional da saúde para entender o material?",
+    "Não. O conteúdo foi feito para ser visual e fácil de acompanhar. Ele também pode servir como apoio de estudo para estudantes e profissionais que queiram revisar assuntos sobre o sono de forma mais prática."
+  ],
+  [
+    "Se eu já estudo ou trabalho na área da saúde, o material ainda pode ser útil?",
+    "Sim, especialmente como uma referência visual para revisar conceitos e localizar assuntos sem precisar procurar tudo em anotações extensas. Ele é um apoio ao estudo, não substitui livros, formação profissional ou protocolos da sua área."
+  ],
+  [
+    "É um curso com videoaulas?",
+    "Não. O produto principal é um material digital ilustrado, com 100 mapas para ler, estudar e consultar no seu ritmo. Não há necessidade de acompanhar aulas para usar o material."
+  ],
+  [
+    "Consigo acessar pelo celular?",
+    "Sim. O material é digital e pode ser aberto em dispositivos que leiam PDF. Como as páginas são horizontais e ilustradas, ampliar a tela pode ajudar na leitura dos detalhes pelo celular."
+  ],
+  [
+    "Os bônus repetem o conteúdo dos 100 mapas?",
+    "Não. Eles ajudam a aproveitar o material principal: o glossário facilita a compreensão dos termos, o atlas aprofunda as estruturas ilustradas e as situações do dia a dia conectam os conceitos a exemplos familiares. Confira na opção de compra escolhida quais bônus estão incluídos."
+  ],
+  [
+    "O certificado vale como formação profissional?",
+    "Não. É um certificado de conclusão do material para registrar seu estudo. Ele não representa habilitação profissional, especialização ou certificação oficial na área da saúde."
+  ],
+  [
+    "O material ensina a diagnosticar ou tratar problemas do sono?",
+    "Não. Os mapas explicam conceitos sobre a saúde do sono para fins educativos. Diagnósticos e tratamentos exigem avaliação de um profissional habilitado."
+  ],
+  [
+    "E se eu comprar e perceber que não era o que procurava?",
+    "Você conta com garantia de 7 dias. Nesse período, pode solicitar o reembolso pelo canal de atendimento informado na compra."
+  ]
 ];
 export function checkoutWithParams(checkout, search = "") {
   if (!checkout || checkout.includes("{{")) return null;
